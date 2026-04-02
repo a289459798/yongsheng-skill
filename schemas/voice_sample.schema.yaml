@@ -1,0 +1,22 @@
+type: object
+required:
+  - voice_sample_id
+  - person_id
+  - source_file_uri
+properties:
+  voice_sample_id:
+    type: string
+  person_id:
+    type: string
+  source_file_uri:
+    type: string
+  transcript:
+    type: string
+  duration_seconds:
+    type: number
+  emotion_label:
+    type: string
+  pause_profile:
+    type: string
+  usable_for_cloning:
+    type: boolean

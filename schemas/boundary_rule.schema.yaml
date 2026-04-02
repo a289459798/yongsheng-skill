@@ -1,0 +1,21 @@
+type: object
+required:
+  - rule_id
+  - person_id
+  - category
+  - action
+properties:
+  rule_id:
+    type: string
+  person_id:
+    type: string
+  category:
+    type: string
+  trigger_patterns:
+    type: array
+    items:
+      type: string
+  action:
+    type: string
+  replacement_style:
+    type: string

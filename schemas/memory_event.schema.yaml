@@ -1,0 +1,22 @@
+type: object
+required:
+  - event_id
+  - person_id
+  - title
+properties:
+  event_id:
+    type: string
+  person_id:
+    type: string
+  title:
+    type: string
+  event_type:
+    type: string
+  summary:
+    type: string
+  first_person_memory:
+    type: string
+  emotional_weight:
+    type: integer
+  confidence_score:
+    type: number

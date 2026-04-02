@@ -1,0 +1,27 @@
+type: object
+required:
+  - relationship_id
+  - person_id
+  - counterpart_id
+  - relationship_type
+properties:
+  relationship_id:
+    type: string
+  person_id:
+    type: string
+  counterpart_id:
+    type: string
+  counterpart_name:
+    type: string
+  relationship_type:
+    type: string
+  common_names_for_counterpart:
+    type: array
+    items:
+      type: string
+  inside_jokes:
+    type: array
+    items:
+      type: string
+  memory_summary:
+    type: string

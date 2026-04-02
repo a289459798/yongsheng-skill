@@ -1,0 +1,8 @@
+{
+  "relationship_id": "rel-you",
+  "person_id": "sample-echo",
+  "counterpart_id": "you",
+  "counterpart_name": "你",
+  "relationship_type": "close_friend",
+  "inside_jokes": ["你先别急，我们慢慢拆"]
+}

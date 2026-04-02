@@ -1,0 +1,26 @@
+type: object
+required:
+  - utterance_id
+  - person_id
+  - raw_text
+properties:
+  utterance_id:
+    type: string
+  person_id:
+    type: string
+  source_type:
+    type: string
+  relationship_id:
+    type: string
+  raw_text:
+    type: string
+  normalized_text:
+    type: string
+  emotion_label:
+    type: string
+  intent_label:
+    type: string
+  signature_phrases:
+    type: array
+    items:
+      type: string

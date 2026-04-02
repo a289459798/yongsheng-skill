@@ -1,0 +1,20 @@
+type: object
+required:
+  - correction_id
+  - person_id
+  - verdict
+properties:
+  correction_id:
+    type: string
+  person_id:
+    type: string
+  relationship_id:
+    type: string
+  verdict:
+    type: string
+  issue_types:
+    type: array
+    items:
+      type: string
+  comment:
+    type: string

@@ -1,0 +1,26 @@
+type: object
+required:
+  - person_id
+  - display_name
+  - consent_status
+properties:
+  person_id:
+    type: string
+  display_name:
+    type: string
+  aliases:
+    type: array
+    items:
+      type: string
+  narrative_summary:
+    type: string
+  personality_summary:
+    type: string
+  speaking_style_summary:
+    type: string
+  emotional_style_summary:
+    type: string
+  decision_style_summary:
+    type: string
+  consent_status:
+    type: string
